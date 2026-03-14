@@ -1,0 +1,47 @@
+@import "tailwindcss";
+body{
+@apply bg-gray-900 selection:text-green-500 selection:bg-black;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+#sections span{
+line-height: 10px;
+border: none;
+}
+#logos{
+animation: swing 15s linear infinite;
+}
+@keyframes swing{
+  0%{translate: 0;}
+  25%{translate: 40px;}
+  50%{translate: 0;}
+  75%{translate: -40px;}
+  100%{translate: 0;}
+}
+#skill {
+  background: linear-gradient(90deg, #a855f7, #7e22ce);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  display: inline-block;
+}
+#reactlogo{
+  animation: rotate 5s linear infinite;
+}
+@keyframes rotate{
+  from{rotate: 0deg;}
+  to{rotate: 360deg;}
+}
+#imageborder{
+  animation: change 6s linear infinite;
+}
+@keyframes change{
+  0%{border-color: #ffffff;}
+  25%{border-color: #a855f7;}
+  50%{border-color: #22d3ee;}
+  75%{border-color: #ec4899;}
+  100%{border-color: white;}
+}
+#line{
+  line-height: 100px;
+}
